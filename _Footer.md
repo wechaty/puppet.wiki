@@ -1,1 +1,1 @@
-© 2016-2018 Chatie/Wechaty - License: `CC BY-SA 4.0`
+© 2018-2019 Chatie/Wechaty - License: `CC BY-SA 4.0`
