@@ -6,12 +6,8 @@
 
 ### PuppetAndroid
 
-#### Talks
-
 * [BSides Rochester 2016: Jamie Geiger: Android Application Function Hooking with Xposed](https://www.youtube.com/watch?v=xE6Tv7FJzkE)
 * [Android Application Function hooking with Xposed](https://docs.google.com/presentation/d/1pZGH-1g6Sz4DzryFmz0YQmSVAntfKsbsN8pHdhFfbww/edit#slide=id.g10f37f6a58_0_6)
-
-#### Links
 
 * [在Genymotion中使用微信](https://blog.slinuxer.com/2015/09/在genymotion中使用微信)
 * [使用Android模拟器实现多个微信的运行](http://www.cfan.com.cn/2016/0419/125806.shtml)
@@ -29,7 +25,7 @@
 * [wtoolxposed sdk](https://github.com/weechatfly/wtoolxposed)
 * [PyMicroChat 基于Android版的Wechat通讯协议研究项目](https://github.com/InfiniteTsukuyomi/PyMicroChat)
 * [微信安卓客户端逆向分析](https://impakho.com/post/wechat-android-client-hack)
-
+* [Xposed 微信辅助模块，实现消息防撤回、模拟位置、运动步数修改、猜拳骰子游戏作弊、零钱余额修改、微信运动一键点赞](https://github.com/wuxiaosu/XposedWechatHelper)
 - [Android Device Changer](http://repo.xposed.info/module/com.bigsing.changer)
 
 更多Wechaty相关Xposed模块:
