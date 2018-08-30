@@ -12,7 +12,7 @@
 | roomQrcode() | ~~No~~ | Yes | Yes
 | roomCreate() | ~~No~~ | Yes | Yes
 | roomAdd() | ~~No~~ | Yes | Yes
-| room.del(Contact) | ~~No~~ | Yes | Yes
+| roomDel() | ~~No~~ | Yes | Yes
 | roomQuit() | ~~No~~ | Yes | Yes
 | roomAnnounce() | ~~No~~ | Yes | Yes
 | roomPayload.owner | ~~No~~ | Yes | ~~No~~
