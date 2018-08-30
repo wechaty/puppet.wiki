@@ -1,21 +1,16 @@
 ## WECHATY PUPPET COMPATIBILITY
 
-| API Support | wechat4u &<br />puppeteer | padchat | Ioscat
+| Puppet API | wechat4u &<br />puppeteer | padchat | Ioscat
 | --- | :---: | :---: | :---: |
-| Permanent Contact.id  | No | Yes | No
-| Permanent Room.id | No | Yes | No
-| Wechaty.say(Contact) | No | Yes | No 
-| Contact.friend() | No | Yes | Yes
-| Contact.say(Contact) | No | Yes | No
-| Room.qrcode() | No | Yes | Yes
-| Room.create(contactList, [topic]) | No | Yes | Yes
-| Room.say(Contact) | No | Yes | No
-| Room.add(Contact) | No | Yes | Yes
-| Room.del(Contact) | No | Yes | Yes
-| Room.quit() | No | Yes | Yes
-| Room.announce([text]) | No | Yes | Yes
-| Room.qrcode() | No | Yes | Yes
-| Room.owner() | No | Yes | No
-| Message.say(Contact) | No | Yes | No
-| Message.toFileBox() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | No
-| Message.toContact() | No | No for Image/Audio/Video<br />No for other Attachments | No
+| Permanent ContactPayload.id  | No | Yes | No
+| ContactPayload.friend | No | Yes | Yes
+| messageSendContact() | No | Yes | No
+| messageFile() | Yes | Yes for Image/Audio/Video<br />No for other Attachments | No
+| Permanent RoomPayload.id | No | Yes | No
+| roomQrcode() | No | Yes | Yes
+| roomCreate() | No | Yes | Yes
+| roomAdd() | No | Yes | Yes
+| room.del(Contact) | No | Yes | Yes
+| roomQuit() | No | Yes | Yes
+| roomAnnounce() | No | Yes | Yes
+| roomPayload.owner | No | Yes | No
