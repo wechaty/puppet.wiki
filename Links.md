@@ -26,6 +26,7 @@
 * [微信安卓客户端逆向分析](https://impakho.com/post/wechat-android-client-hack)
 * [Xposed 微信辅助模块，实现消息防撤回、模拟位置、运动步数修改、猜拳骰子游戏作弊、零钱余额修改、微信运动一键点赞](https://github.com/wuxiaosu/XposedWechatHelper)
 - [Android Device Changer](http://repo.xposed.info/module/com.bigsing.changer)
+- [一个能让微信 Material Design 化的 Xposed 模块](https://github.com/Blankeer/MDWechat)
 
 更多Wechaty相关Xposed模块:
 
