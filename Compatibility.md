@@ -26,5 +26,5 @@
 | roomAdd() | ~~No~~ | Yes | Yes
 | roomDel() | ~~No~~ | Yes | Yes
 | roomQuit() | ~~No~~ | Yes | Yes
-| roomAnnounce() | ~~No~~ | Partial(Can not get room announce at this monent) | Partial(Can not get room announce at this monent)
+| roomAnnounce() | ~~No~~ | Partial(Can not get room announce at this monent) | Yes
 | roomPayload.owner | ~~No~~ | Yes | ~~No~~
