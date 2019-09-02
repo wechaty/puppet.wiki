@@ -54,6 +54,7 @@
 * [C/C++ Memory Hacking — API Call Hooking | Intercepting API calls](https://www.youtube.com/watch?v=knPMS01QbxU)
 * [如何实现Hook替换Windows上的AP函数](http://blog.csdn.net/friendan/article/details/12226201)
 * [PC Hook](https://github.com/InfiniteTsukuyomi/PcHook)
+* [超级微信电脑客户端，支持多开、防消息撤销、语音消息备份...开放WeChatSDK](https://github.com/anhkgg/SuperWeChatPC)
 
 ### PuppetMac
 
