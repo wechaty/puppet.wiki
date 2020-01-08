@@ -60,6 +60,7 @@
 
 * [两行代码组织 Mac 微信撤回消息](https://juejin.im/entry/58d8bdff570c350058e1d210)
 * [A powerful assistant for wechat macOS](https://github.com/TKkk-iOSer/WeChatPlugin-MacOS)
+* [Mac版微信的功能拓展](https://github.com/MustangYM/WeChatExtension-ForMac)
 
 ### PuppetPhp
 
