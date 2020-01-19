@@ -55,6 +55,8 @@
 * [如何实现Hook替换Windows上的AP函数](http://blog.csdn.net/friendan/article/details/12226201)
 * [PC Hook](https://github.com/InfiniteTsukuyomi/PcHook)
 * [超级微信电脑客户端，支持多开、防消息撤销、语音消息备份...开放WeChatSDK](https://github.com/anhkgg/SuperWeChatPC)
+* [云课堂《2019 PC微信 探秘》示例代码](https://github.com/zmrbak/PcWeChatHooK)
+* [PC微信逆向分析のWeTool内部探秘 - 赵庆明](https://bbs.pediy.com/thread-254433.htm)
 
 ### PuppetMac
 
