@@ -57,6 +57,7 @@
 * [超级微信电脑客户端，支持多开、防消息撤销、语音消息备份...开放WeChatSDK](https://github.com/anhkgg/SuperWeChatPC)
 * [云课堂《2019 PC微信 探秘》示例代码](https://github.com/zmrbak/PcWeChatHooK)
 * [PC微信逆向分析のWeTool内部探秘 - 赵庆明](https://bbs.pediy.com/thread-254433.htm)
+* [Wechat Hook TO Restful API](https://github.com/wsbblyy/wechat-pc-hook-api)
 
 ### PuppetMac
 
