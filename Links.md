@@ -58,6 +58,7 @@
 * [云课堂《2019 PC微信 探秘》示例代码](https://github.com/zmrbak/PcWeChatHooK)
 * [PC微信逆向分析のWeTool内部探秘 - 赵庆明](https://bbs.pediy.com/thread-254433.htm)
 * [Wechat Hook TO Restful API](https://github.com/wsbblyy/wechat-pc-hook-api)
+* [PC微信逆向，50余个功能的实现](https://blog.csdn.net/u011021711/article/details/102565135)
 
 ### PuppetMac
 
