@@ -59,6 +59,8 @@
 * [PC微信逆向分析のWeTool内部探秘 - 赵庆明](https://bbs.pediy.com/thread-254433.htm)
 * [Wechat Hook TO Restful API](https://github.com/wsbblyy/wechat-pc-hook-api)
 * [PC微信逆向，50余个功能的实现](https://blog.csdn.net/u011021711/article/details/102565135)
+* [酷Q Air / Pro on Wine](https://cqp.cc/t/30966)
+- [使用 Wine 在 Docker 容器中运行 酷Q Air / Pro](https://github.com/CoolQ/docker-wine-coolq)
 
 ### PuppetMac
 
