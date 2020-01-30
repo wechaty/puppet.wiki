@@ -72,6 +72,10 @@
 
 * [ipad协议http接口服务](https://github.com/fastgoo/ipadchat-api)
 
+### PuppetQQ
+
+- [IOTQQ --为跨平台而生](https://github.com/IOTQQ/IOTQQ)
+
 ## 6. PUPPET FAQ
 
 ## RESOURCES
