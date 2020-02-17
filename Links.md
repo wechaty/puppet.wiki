@@ -78,6 +78,11 @@
 
 - [IOTQQ --为跨平台而生](https://github.com/IOTQQ/IOTQQ)
 
+### 3rd Parties
+
+1. [桔子互动](https://juzibot.wjx.cn/jq/55789515.aspx)
+1. [微桔API](www.bbaos.com/docs/index)
+
 ## 6. PUPPET FAQ
 
 ## RESOURCES
