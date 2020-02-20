@@ -48,8 +48,11 @@
 
 * [padchat-sdk 微信ipad协议终端sdk](https://github.com/binsee/padchat-sdk)
 
-### PuppetWindows
+### Puppet PC Windows
 
+* HeZone
+  - [HeZone - pc微信hook 课程例子源码](https://github.com/hedada-hc/pc_wechat_hook)
+  - [Video List - 2019PC微信hook逆向分析](https://www.bilibili.com/video/av81454006)
 * [Wechat Hook TO Restful API](https://github.com/wsbblyy/wechat-pc-hook-api)
 
 ### PuppetWine
