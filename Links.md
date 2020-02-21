@@ -51,8 +51,9 @@
 ### Puppet PC Windows
 
 * HeZone
-  - [HeZone - pc微信hook 课程例子源码](https://github.com/hedada-hc/pc_wechat_hook)
+  - [HeZone - 网易云课堂 - pc微信hook 课程例子源码](https://github.com/hedada-hc/pc_wechat_hook)
   - [Video List - 2019PC微信hook逆向分析](https://www.bilibili.com/video/av81454006)
+* [赵庆明 - 网易云课堂《2019 PC微信 探秘》示例代码](https://github.com/zmrbak/PcWeChatHooK)
 * [Wechat Hook TO Restful API](https://github.com/wsbblyy/wechat-pc-hook-api)
 
 ### PuppetWine
@@ -62,7 +63,6 @@
 * [如何实现Hook替换Windows上的AP函数](http://blog.csdn.net/friendan/article/details/12226201)
 * [PC Hook](https://github.com/InfiniteTsukuyomi/PcHook)
 * [超级微信电脑客户端，支持多开、防消息撤销、语音消息备份...开放WeChatSDK](https://github.com/anhkgg/SuperWeChatPC)
-* [云课堂《2019 PC微信 探秘》示例代码](https://github.com/zmrbak/PcWeChatHooK)
 * [PC微信逆向分析のWeTool内部探秘 - 赵庆明](https://bbs.pediy.com/thread-254433.htm)
 * [PC微信逆向，50余个功能的实现](https://blog.csdn.net/u011021711/article/details/102565135)
 * [酷Q Air / Pro on Wine](https://cqp.cc/t/30966)
