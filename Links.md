@@ -60,6 +60,7 @@
   - [Video List - 2019PC微信hook逆向分析](https://www.bilibili.com/video/av81454006)
 * [赵庆明 - 网易云课堂《2019 PC微信 探秘》示例代码](https://github.com/zmrbak/PcWeChatHooK)
 * [Wechat Hook TO Restful API](https://github.com/wsbblyy/wechat-pc-hook-api)
+* [A wechat pc hook program](https://github.com/Alioth1017/wechat-hook)
 
 ### PuppetWine
 
