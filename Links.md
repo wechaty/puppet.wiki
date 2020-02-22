@@ -35,6 +35,11 @@
 * [Wechat Spellbook 是一个使用Kotlin编写的开源微信插件框架，底层需要 Xposed 或 VirtualXposed 等Hooking框架的支持，而顶层可以轻松对接Java、Kotlin、Scala等JVM系语言。让程序员能够在几分钟内编写出简单的微信插件，随意揉捏微信的内部逻辑。](https://github.com/Gh0u1L5/WechatSpellbook)
 * [Enjoy hooking wechat,by Xposed,Root,Accessibility,and so on…](https://github.com/duqian291902259/WechatHook-Dusan)
 
+#### Android as a Server
+
+* [Android逆向之无加固下的Java层和Native层模拟的调度解决方案]([https://bbs.nightteam.cn/thread-86.htm)
+* [基于长链接和代码注入的Android private API暴露框架](https://github.com/virjar/sekiro)
+
 ### PuppetIos
 
 * [IOS: A Powerful WeChat Robot for Example](https://github.com/iosre/WeChatRobotForExample)
