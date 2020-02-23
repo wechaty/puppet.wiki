@@ -20,6 +20,7 @@ The following talk was given by [@huan](https://github.com/huan) who is author o
 1. [超级微信电脑客户端，支持多开、防消息撤销、语音消息备份...开放WeChatSDK](https://github.com/anhkgg/SuperWeChatPC)
 1. [PC微信逆向分析のWeTool内部探秘 - 赵庆明](https://bbs.pediy.com/thread-254433.htm)
 1. [PC微信逆向，50余个功能的实现](https://blog.csdn.net/u011021711/article/details/102565135)
+1. [NET C#微信个人号 HOOK 基于微信2.8.0版本 全接口 微信机器人 淘宝客](https://github.com/0x0E24/weixin_wechat_hook)
 
 ### Video Tutorials
 
