@@ -24,9 +24,9 @@ The following talk was given by [@huan](https://github.com/huan) who is author o
 ### Video Tutorials
 
 1. [Hezone - 2019PC微信hook逆向分析](https://www.bilibili.com/video/av81454006)
-  1. [pc微信hook 课程例子源码](https://github.com/hedada-hc/pc_wechat_hook)
+    - [pc微信hook 课程例子源码](https://github.com/hedada-hc/pc_wechat_hook)
 1. [赵庆明 - 2019PC微信探秘：X86软件逆向分析实战(IDA)](https://www.bilibili.com/video/av72012488)
-  1. [《2019 PC微信 探秘》示例代码](https://github.com/zmrbak/PcWeChatHooK)
+    - [《2019 PC微信 探秘》示例代码](https://github.com/zmrbak/PcWeChatHooK)
 1. [魏培林 - Pc微信Hook_逆向分析易语言专题](https://www.bilibili.com/video/av56365117)
 1. [分析如何禁止微信自动更新](https://www.bilibili.com/video/av75595562/)
 
@@ -37,7 +37,7 @@ The following talk was given by [@huan](https://github.com/huan) who is author o
 
 ## Frida
 
-Frida is a framework which allows us to inject JavaScript into native running applications for Android/iOS/Win32/Linux.
+Frida is a framework that allows us to inject JavaScript into native running applications for Android/iOS/Win32/Linux.
 
 1. [Prototyping And Reverse Engineering With Frida by Jay Harris](https://www.youtube.com/watch?v=cLUl_jK59EM)
 1. [FSCONS 2017 - Karl Trygve Kalleberg - Taking back control of the software running on your hardware](https://www.youtube.com/watch?v=xBzLOLlQMLo)
