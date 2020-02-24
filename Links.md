@@ -1,4 +1,4 @@
-# Wechaty History
+> # Wechaty History
 
 The following talk was given by [@huan](https://github.com/huan) who is author of Wechaty:
 
@@ -93,6 +93,7 @@ Frida is a framework that allows us to inject JavaScript into native running app
 1. [Mac版企业微信消息防撤回, 聊天会话去水印](https://github.com/MustangYM/WeChatICU-ForMac)
 1. [A powerful assistant for wechat macOS](https://github.com/TKkk-iOSer/WeChatPlugin-MacOS)
 1. [Mac版微信的功能拓展](https://github.com/MustangYM/WeChatExtension-ForMac)
+1. [Plugin For Mac WeChat (with Proto Buffer)]https://github.com/AlayshChen/WeChatPlugin/
 
 ## QQ
 
