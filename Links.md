@@ -83,6 +83,7 @@ Frida is a framework that allows us to inject JavaScript into native running app
 1. [Make WeChat Great Again](http://yulingtianxia.com/blog/2017/02/28/Make-WeChat-Great-Again/)
 1. [如何在逆向工程中 Hook 得更准 - 微信屏蔽好友&群消息实战](http://yulingtianxia.com/blog/2017/03/06/How-to-hook-the-correct-method-in-reverse-engineering/)
 1. [CaptainHook Tweak、Logos Tweak and Command-line Tool、Patch iOS Apps, Without Jailbreak.](https://github.com/AloneMonkey/MonkeyDev)
+1. [不止于抢红包，功能丰富的微信插件](https://github.com/DKJone/DKWechatHelper)
 
 ### PuppetPad
 
