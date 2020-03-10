@@ -89,13 +89,13 @@ Frida is a framework that allows us to inject JavaScript into native running app
 
 1. [padchat-sdk 微信ipad协议终端sdk](https://github.com/binsee/padchat-sdk)
 
-## MacOS
+## macOS
 
 1. [两行代码组织 Mac 微信撤回消息](https://juejin.im/entry/58d8bdff570c350058e1d210)
 1. [Mac版企业微信消息防撤回, 聊天会话去水印](https://github.com/MustangYM/WeChatICU-ForMac)
 1. [A powerful assistant for wechat macOS](https://github.com/TKkk-iOSer/WeChatPlugin-MacOS)
 1. [Mac版微信的功能拓展](https://github.com/MustangYM/WeChatExtension-ForMac)
-1. [Plugin For Mac WeChat (with Proto Buffer)]https://github.com/AlayshChen/WeChatPlugin/
+1. [Plugin For Mac WeChat (with Proto Buffer)](https://github.com/AlayshChen/WeChatPlugin/)
 
 ## QQ
 
