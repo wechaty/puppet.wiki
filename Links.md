@@ -22,6 +22,7 @@ The following talk was given by [@huan](https://github.com/huan) who is author o
 1. [PC微信逆向，50余个功能的实现](https://blog.csdn.net/u011021711/article/details/102565135)
 1. [NET C#微信个人号 HOOK 基于微信2.8.0版本 全接口 微信机器人 淘宝客](https://github.com/0x0E24/weixin_wechat_hook)
 1. [windows PC微信 2.8 逆向 C 语言](https://github.com/codeByDog/pcWechat)
+1. [微信 pc hook | Python](https://github.com/holdyeah/wechat-pc-hook-python)
 
 ### Video Tutorials
 
