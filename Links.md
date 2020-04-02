@@ -44,6 +44,7 @@ Frida is a framework that allows us to inject JavaScript into native running app
 
 1. [Prototyping And Reverse Engineering With Frida by Jay Harris](https://www.youtube.com/watch?v=cLUl_jK59EM)
 1. [FSCONS 2017 - Karl Trygve Kalleberg - Taking back control of the software running on your hardware](https://www.youtube.com/watch?v=xBzLOLlQMLo)
+1. [Android微信逆向--实现发朋友圈动态](https://zhuanlan.zhihu.com/p/121744054)
 
 ## Android
 
