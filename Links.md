@@ -6,7 +6,7 @@ The following talk was given by [@huan](https://github.com/huan) who is author o
 
 ## 3rd Parties
 
-1. [桔子互动](https://juzibot.wjx.cn/jq/55789515.aspx)
+1. [句子互动](https://juzibot.wjx.cn/jq/55789515.aspx)
 1. [微桔API](www.bbaos.com/docs/index)
 
 ## PC Windows
@@ -102,6 +102,8 @@ Frida is a framework that allows us to inject JavaScript into native running app
 ## QQ
 
 1. [IOTQQ --为跨平台而生](https://github.com/IOTQQ/IOTQQ)
+1. [QQ bot out of the box](https://github.com/koishijs/koishi)
+1. [cqhttp的golang实现，轻量、原生跨平台](https://github.com/Mrs4s/go-cqhttp)
 
 ## Serverization
 
