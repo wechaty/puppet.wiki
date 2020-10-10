@@ -7,7 +7,7 @@ The following talk was given by [@huan](https://github.com/huan) who is author o
 ## 3rd Parties
 
 1. [句子互动](https://juzibot.wjx.cn/jq/55789515.aspx)
-1. [微桔API](www.bbaos.com/docs/index)
+1. [微桔API](http://www.bbaos.com/docs/index)
 
 ## PC Windows
 
