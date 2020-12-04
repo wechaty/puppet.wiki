@@ -2,18 +2,20 @@
 
 ### 1. For Puppet User
 
+| Protocol | Puppet Provider | Environment Variable |
+| --- | --- | --- |
+| Web | [PuppetPuppeteer](https://github.com/wechaty/wechaty-puppet-puppeteer) | `export WECHATY_PUPPET=wechaty-puppet-puppeteer` |
+| Windows | [PuppetWxwork](https://github.com/juzibot/wxwork-tester) | `export WECHATY_PUPPET=wechaty-puppet-hostie` |
+| Mock | [PuppetMock](https://github.com/wechaty/wechaty-puppet-mock) | `export WECHATY_PUPPET=wechaty-puppet-mock` |
+| Web | [PuppetWechat4u](https://github.com/wechaty/wechaty-puppet-wechat4u) | `export WECHATY_PUPPET=wechaty-puppet-wechat4u` |
+| iPad | [PuppetRock](https://github.com/wechaty/puppet-service-providers) | `export WECHATY_PUPPET=wechaty-puppet-hostie` |
+| iPad | [PuppetPadLocal](https://github.com/wechaty/puppet-service-providers) | `export WECHATY_PUPPET=wechaty-puppet-hostie` |
+| Windows | [PuppetDonut](https://github.com/wechaty/puppet-service-providers) | `export WECHATY_PUPPET=wechaty-puppet-hostie` |
+| iPad | ~~PuppetPadpro~~ **DEPRECATED** | `export WECHATY_PUPPET=wechaty-puppet-padpro` |
+| iPad | ~~PuppetPadchat~~ **DEPRECATED** | `export WECHATY_PUPPET=wechaty-puppet-padchat` |
+| iPad | ~~PuppetPadplus~~ **DEPRECATED** | `export WECHATY_PUPPET=wechaty-puppet-padplus` |
+| Mac | ~~PuppetMacpro~~ **DEPRECATED** | `export WECHATY_PUPPET=wechaty-puppet-macpro` |
 
-| Wechaty Puppet                                                         | Backend Protocol            | Npm Name                 | Npm Version                                                               | Stage   |
-| :----------------------------------------------------------------------| :---------------------------| :------------------------| :-------------------------------------------------------------------------| :-------|
-| [PuppetPuppeteer](https://github.com/Chatie/wechaty-puppet-puppeteer)  | Web API via Browser Hooking | wechaty-puppet-puppeteer | ![PuppetPuppeteer](https://badge.fury.io/js/wechaty-puppet-puppeteer.svg)<br />[![npm (tag)](https://img.shields.io/npm/v/wechaty-puppet-puppeteer/next.svg)](https://www.npmjs.com/package/wechaty-puppet-puppeteer?activeTab=versions) | ![Stage:Release](https://img.shields.io/badge/Stage-Release-green.svg)  |
-| ~~[PuppetPadchat](https://github.com/lijiarui/wechaty-puppet-padchat)~~ DEPRECATED    | iPad Protocol               | wechaty-puppet-padchat   | ![PuppetPadchat](https://badge.fury.io/js/wechaty-puppet-padchat.svg) <br /> [![npm (tag)](https://img.shields.io/npm/v/wechaty-puppet-padchat/next.svg)](https://www.npmjs.com/package/wechaty-puppet-padchat?activeTab=versions)    | ![Stage:Deprecated](https://img.shields.io/badge/Stage-Deprecated-red.svg)    |
-| ~~[PuppetPadpro](https://github.com/botorange/wechaty-puppet-padpro)~~ DEPRECATED    | iPad Protocol               | wechaty-puppet-padpro   | ![PuppetPadpro](https://badge.fury.io/js/wechaty-puppet-padpro.svg) <br /> [![npm (tag)](https://img.shields.io/npm/v/wechaty-puppet-padpro/next.svg)](https://www.npmjs.com/package/wechaty-puppet-padpro?activeTab=versions)    | ![Stage:Release](https://img.shields.io/badge/Stage-Deprecated-red.svg)    |
-| [PuppetPadplus](https://github.com/wechaty/wechaty-puppet-padplus) | iPad Protocol          | wechaty-puppet-padplus    | ![PuppetPadplus](https://badge.fury.io/js/wechaty-puppet-padplus.svg) <br /> [![npm (tag)](https://img.shields.io/npm/v/wechaty-puppet-padplus/next.svg)](https://img.shields.io/npm/v/wechaty-puppet-padplus/next.svg)      | ![Stage:Release](https://img.shields.io/badge/Stage-Release-green.svg)      |
-| [PuppetMacpro](https://github.com/juzibot/wechaty-puppet-macpro) | Mac Protocol          | wechaty-puppet-macpro    | ![PuppetMacpro](https://badge.fury.io/js/wechaty-puppet-macpro.svg) <br /> [![npm (tag)](https://img.shields.io/npm/v/wechaty-puppet-macpro/next.svg)](https://img.shields.io/npm/v/wechaty-puppet-macpro/next.svg)      | ![Stage:Release](https://img.shields.io/badge/Stage-Alpha-red.svg)      |
-| [PuppetWechat4u](https://github.com/Chatie/wechaty-puppet-wechat4u)    | Web API via HTTP            | wechaty-puppet-wechat4u  | ![PuppetWechat4u](https://badge.fury.io/js/wechaty-puppet-wechat4u.svg) <br /> [![npm (tag)](https://img.shields.io/npm/v/wechaty-puppet-wechat4u/next.svg)](https://www.npmjs.com/package/wechaty-puppet-wechat4u?activeTab=versions)  | ![Stage:Release](https://img.shields.io/badge/Stage-Alpha-red.svg)      |
-| [PuppetIoscat](https://github.com/linyimin-bupt/wechaty-puppet-ioscat) | iPhone App Hooking          | wechaty-puppet-ioscat    | ![PuppetIoscat](https://badge.fury.io/js/wechaty-puppet-ioscat.svg) <br /> [![npm (tag)](https://img.shields.io/npm/v/wechaty-puppet-ioscat/next.svg)](https://www.npmjs.com/package/wechaty-puppet-ioscat?activeTab=versions)      | ![Stage:Release](https://img.shields.io/badge/Stage-Alpha-red.svg)      |
-| TBW                                                                    | Android Hook                | Android                  | 0.0.0                                                                     | ![Stage:Release](https://img.shields.io/badge/Stage-Plan-lightgrey.svg) |
-| TBW                                                                    | Win32 Hook                  | Win32                    | 0.0.0                                                                     | ![Stage:Release](https://img.shields.io/badge/Stage-Plan-lightgrey.svg) |
 
 ### 2. For Puppet Builder
 
