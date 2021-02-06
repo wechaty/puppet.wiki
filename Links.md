@@ -1,14 +1,3 @@
-> # Wechaty History
-
-The following talk was given by [@huan](https://github.com/huan) who is author of Wechaty:
-
-1. [Powered by WebDriver: Wechaty 101](https://blog.chatie.io/wechaty-101-presentation/)
-
-## 3rd Parties
-
-1. [句子互动](https://juzibot.wjx.cn/jq/55789515.aspx)
-1. [微桔API](http://www.bbaos.com/docs/index)
-
 ## PC Windows
 
 1. [Wechat Hook TO Restful API](https://github.com/wsbblyy/wechat-pc-hook-api)
@@ -110,3 +99,8 @@ Frida is a framework that allows us to inject JavaScript into native running app
 1. [Android逆向之无加固下的Java层和Native层模拟的调度解决方案]([https://bbs.nightteam.cn/thread-86.htm)
 1. [基于长链接和代码注入的Android private API暴露框架](https://github.com/virjar/sekiro)
 1. [ipad协议http接口服务](https://github.com/fastgoo/ipadchat-api)
+
+## 3rd Parties
+
+1. [句子互动](https://juzibot.wjx.cn/jq/55789515.aspx)
+1. [微桔API](http://www.bbaos.com/docs/index)
