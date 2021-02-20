@@ -104,3 +104,5 @@ Frida is a framework that allows us to inject JavaScript into native running app
 
 1. [句子互动](https://juzibot.wjx.cn/jq/55789515.aspx)
 1. [微桔API](http://www.bbaos.com/docs/index)
+1. [微控管家](https://www.wkteam.cn/api-wen-dang2/peng-you-quan/snsSend.html)
+1. [微信iPad协议](http://www.docway.net/project/1XgSYl3dSCH/1XgWAS5g144)
