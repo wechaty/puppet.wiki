@@ -2,7 +2,7 @@
 
 ### Puppet Comparison
 
-Puppet | donut | padplus | wxwork | rock
+Puppet | donut | padplus | wxwork | paimon
 :---|:---:|:---:| :---:| :---:
 支持账号|个人微信|个人微信|企业微信|个人微信
 **<消息>**|  |  |  |
